@@ -1,7 +1,7 @@
 [project]
 name = "github-ai-code-analyzer"
 version = "0.1.0"
-description = "Add your description here"
+description = "An AI code analyzer that analyzes and lets you chat with the github repository you provide"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
